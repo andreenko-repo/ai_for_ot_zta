@@ -1,7 +1,5 @@
 # Zero-Trust ISA/IEC 62443 Compliant AI Agent Architecture in Segmented OT Environment
 
-**Author:** Anton Andreenko, Member, IEEE
-
 ## Overview
 
 This repository contains the high-resolution architectural figures and experimental evaluation data for the paper **"Zero-Trust ISA/IEC 62443 Compliant AI Agent Architecture in Segmented OT Environment."**
